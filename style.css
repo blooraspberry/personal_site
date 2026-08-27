@@ -185,12 +185,71 @@ main {
   font-size: 1rem;
 }
 
-.about p.placeholder-note {
+.about p.placeholder-note,
+.contact p.placeholder-note {
   color: var(--muted);
   font-size: 0.85rem;
   font-style: italic;
   border-left: 2px solid var(--border);
   padding-left: 0.9rem;
+}
+
+.contact {
+  padding: 2.5rem 0 3rem;
+}
+
+.contact > p {
+  margin: 0 0 1.5rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  max-width: 460px;
+}
+
+.contact-form label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--muted);
+  margin-bottom: -0.7rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.65rem 0.8rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--fg);
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.contact-form button {
+  align-self: flex-start;
+  background: var(--accent);
+  color: var(--bg);
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem 1.6rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  opacity: 0.9;
 }
 
 .site-footer {
