@@ -28,28 +28,24 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--fg);
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-family: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   line-height: 1.6;
 }
 
 .profile {
-  max-width: 560px;
+  max-width: 720px;
   margin: 0 auto;
-  padding: 4.5rem 1.5rem 2rem;
-  text-align: center;
+  padding: 4rem 1.5rem 0;
 }
 
 .avatar {
-  width: 80px;
-  height: 80px;
-  margin: 0 auto 1.4rem;
+  width: 72px;
+  height: 72px;
+  margin: 0 0 1.25rem;
   border-radius: 50%;
   background: #ffffff;
   border: 1px solid var(--border);
   overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .avatar img {
@@ -59,25 +55,23 @@ body {
 }
 
 .profile h1 {
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: 700;
-  font-size: 2rem;
-  margin: 0 0 0.4rem;
-  letter-spacing: -0.01em;
+  font-weight: 600;
+  font-size: 2.25rem;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin: 0 0 0.35rem;
 }
 
 .profile .tagline {
   color: var(--muted);
-  font-size: 0.95rem;
-  margin: 0 0 1.5rem;
-  letter-spacing: 0.02em;
+  font-size: 1.05rem;
+  margin: 0 0 1.25rem;
 }
 
 .socials {
   display: flex;
-  justify-content: center;
   gap: 0.6rem;
-  margin-bottom: 1.75rem;
+  margin-bottom: 2rem;
 }
 
 .socials a {
@@ -99,64 +93,63 @@ body {
 
 .profile nav {
   display: flex;
-  justify-content: center;
-  gap: 2rem;
-  border-top: 1px solid var(--border);
-  padding-top: 1.2rem;
+  gap: 1.75rem;
+  border-bottom: 1px solid var(--border);
 }
 
 .profile nav a {
   color: var(--muted);
   text-decoration: none;
-  font-size: 0.78rem;
+  font-size: 1rem;
   font-weight: 500;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  padding-bottom: 0.5rem;
+  padding-bottom: 0.7rem;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
 }
 
 .profile nav a.active {
-  color: var(--accent);
-  border-bottom: 2px solid var(--accent);
+  color: var(--fg);
+  border-bottom-color: var(--accent);
 }
 
 main {
-  max-width: 780px;
+  max-width: 720px;
   margin: 0 auto;
   padding: 0 1.5rem;
 }
 
 .projects {
-  padding: 2.5rem 0 3rem;
+  padding: 2rem 0 3rem;
 }
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1rem;
 }
 
 .project-card {
   background: var(--card-bg);
   border: 1px solid var(--border);
-  border-radius: 6px;
-  padding: 1.75rem;
+  border-radius: 10px;
+  padding: 1.5rem;
   display: flex;
   flex-direction: column;
   box-shadow: var(--shadow);
 }
 
 .project-card h3 {
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: 700;
-  margin: 0 0 0.6rem;
-  font-size: 1.1rem;
+  font-weight: 600;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.4rem;
 }
 
 .project-card p {
   color: var(--muted);
-  font-size: 0.92rem;
-  margin: 0 0 1.1rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0;
   flex-grow: 1;
 }
 
@@ -169,9 +162,9 @@ main {
 .project-link {
   color: var(--accent);
   text-decoration: none;
-  font-size: 0.85rem;
+  font-size: 1rem;
   font-weight: 500;
-  letter-spacing: 0.03em;
+  margin-top: 1rem;
 }
 
 .project-link:hover {
@@ -179,34 +172,25 @@ main {
 }
 
 .about {
-  padding: 2.5rem 0 3rem;
+  padding: 2rem 0 3rem;
 }
 
 .about p {
-  margin: 0 0 1.1rem;
-  font-size: 1rem;
+  margin: 0 0 1.25rem;
+  max-width: 34em;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: var(--muted);
 }
 
-.about-list {
-  list-style: none;
-  margin: 0 0 1.1rem;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-}
-
-.about-list li {
-  position: relative;
-  padding-left: 1.1rem;
-  font-size: 1rem;
-}
-
-.about-list li::before {
-  content: "–";
-  position: absolute;
-  left: 0;
-  color: var(--accent);
+.about .about-lead {
+  margin-bottom: 1.75rem;
+  font-size: clamp(1.6rem, 5vw, 2rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+  text-wrap: balance;
 }
 
 .about p.placeholder-note,
@@ -219,18 +203,22 @@ main {
 }
 
 .contact {
-  padding: 2.5rem 0 3rem;
+  padding: 2rem 0 3rem;
 }
 
 .contact > p {
-  margin: 0 0 1.5rem;
+  margin: 0 0 1rem;
 }
 
 .contact-form {
   display: flex;
   flex-direction: column;
   gap: 1.1rem;
-  max-width: 460px;
+  padding: 1.5rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
 }
 
 .contact-form label {
@@ -242,7 +230,7 @@ main {
 
 .contact-form input,
 .contact-form textarea {
-  background: var(--card-bg);
+  background: var(--bg);
   border: 1px solid var(--border);
   border-radius: 6px;
   padding: 0.65rem 0.8rem;
@@ -277,10 +265,9 @@ main {
 }
 
 .site-footer {
-  max-width: 780px;
+  max-width: 720px;
   margin: 0 auto;
-  padding: 2rem 1.5rem 3rem;
+  padding: 0 1.5rem 3rem;
   color: var(--muted);
-  font-size: 0.8rem;
-  text-align: center;
+  font-size: 0.875rem;
 }
